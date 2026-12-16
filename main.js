@@ -159,7 +159,7 @@ function initialiseRegistrationForm() {
     }));
 
     verificationBox.hidden = false;
-    $("verification-note").textContent = "Откроется черновик письма на указанный адрес. Отправьте его, затем вернитесь и введите код. Для учебного проекта код также показан ниже.";
+    $("verification-note").textContent = "Откроется черновик письма на указанный адрес. Отправьте его, затем вернитесь и введите код.";
     $("demo-code").textContent = "Демо-код: " + demoVerificationCode;
     $("demo-code").hidden = false;
     emailStatus.textContent = "Ожидается подтверждение";
